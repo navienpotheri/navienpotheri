@@ -2,11 +2,11 @@
 
 I like building AI tools, and I'm obsessed with the gap between cognition and computation.
 
-I work on how AI agents behave when they have real work to do: in teams, with tools, under unclear rules.
+I work on how AI agents behave when they work under real-world conditions: distribution shifts, ambiguous states, untrusted inputs, and multi-turn feedback loops
 
 ## Now
 
-- **[Under Real Conditions](https://github.com/navienpotheri/Under-Real-Conditions)**: a multi-agent benchmark for knowledge work, where Indian regional languages, ambiguous tool use and multi-agent systems meet.
+- **[Under Real Conditions](https://github.com/navienpotheri/Under-Real-Conditions)**: a multi-agent benchmark at the intersection of knowledge work, Indian regional languages, ambiguous tool use.
 - **[Agent Social](https://github.com/navienpotheri/agent-social)**: a simulated society where agents earn credibility and interact through courts, markets and banks.
 
 ## Projects
